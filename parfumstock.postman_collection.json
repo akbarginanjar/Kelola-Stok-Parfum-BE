@@ -1,0 +1,973 @@
+{
+	"info": {
+		"_postman_id": "2d1f4a9b-8e2b-426c-94e4-7d5225c5d012",
+		"name": "Parfum Stock Management System",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Dashboard",
+			"item": [
+				{
+					"name": "Get Dashboard Summary",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/api/dashboard",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"dashboard"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Master Data",
+			"item": [
+				{
+					"name": "Aroma",
+					"item": [
+						{
+							"name": "Create Aroma",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"namaAroma\": \"Rose Sweet\",\n  \"kategori\": \"Floral\"\n}"
+								},
+								"url": {
+									"raw": "{{base_url}}/api/aromas",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"aromas"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get All Aroma",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{base_url}}/api/aromas?search=Rose&page=0&size=10&sort=namaAroma,asc",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"aromas"
+									],
+									"query": [
+										{
+											"key": "search",
+											"value": "Rose"
+										},
+										{
+											"key": "page",
+											"value": "0"
+										},
+										{
+											"key": "size",
+											"value": "10"
+										},
+										{
+											"key": "sort",
+											"value": "namaAroma,asc"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get Aroma By Id",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{base_url}}/api/aromas/1",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"aromas",
+										"1"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Update Aroma",
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"namaAroma\": \"Rose Fresh\",\n  \"kategori\": \"Floral\"\n}"
+								},
+								"url": {
+									"raw": "{{base_url}}/api/aromas/1",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"aromas",
+										"1"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Delete Aroma",
+							"request": {
+								"method": "DELETE",
+								"header": [],
+								"url": {
+									"raw": "{{base_url}}/api/aromas/1",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"aromas",
+										"1"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Ukuran Botol",
+					"item": [
+						{
+							"name": "Create Ukuran Botol",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"ukuran\": \"120 ml\"\n}"
+								},
+								"url": {
+									"raw": "{{base_url}}/api/ukuran-botol",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"ukuran-botol"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get All Ukuran Botol",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{base_url}}/api/ukuran-botol?page=0&size=10",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"ukuran-botol"
+									],
+									"query": [
+										{
+											"key": "page",
+											"value": "0"
+										},
+										{
+											"key": "size",
+											"value": "10"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get Ukuran Botol By Id",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{base_url}}/api/ukuran-botol/1",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"ukuran-botol",
+										"1"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Update Ukuran Botol",
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"ukuran\": \"150 ml\"\n}"
+								},
+								"url": {
+									"raw": "{{base_url}}/api/ukuran-botol/1",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"ukuran-botol",
+										"1"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Delete Ukuran Botol",
+							"request": {
+								"method": "DELETE",
+								"header": [],
+								"url": {
+									"raw": "{{base_url}}/api/ukuran-botol/1",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"ukuran-botol",
+										"1"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Kualitas Bibit",
+					"item": [
+						{
+							"name": "Create Kualitas Bibit",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"nama\": \"Platinum Exclusive\"\n}"
+								},
+								"url": {
+									"raw": "{{base_url}}/api/kualitas-bibit",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"kualitas-bibit"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get All Kualitas Bibit",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{base_url}}/api/kualitas-bibit?page=0&size=10",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"kualitas-bibit"
+									],
+									"query": [
+										{
+											"key": "page",
+											"value": "0"
+										},
+										{
+											"key": "size",
+											"value": "10"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get Kualitas Bibit By Id",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{base_url}}/api/kualitas-bibit/1",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"kualitas-bibit",
+										"1"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Update Kualitas Bibit",
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"nama\": \"Platinum Extreme\"\n}"
+								},
+								"url": {
+									"raw": "{{base_url}}/api/kualitas-bibit/1",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"kualitas-bibit",
+										"1"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Delete Kualitas Bibit",
+							"request": {
+								"method": "DELETE",
+								"header": [],
+								"url": {
+									"raw": "{{base_url}}/api/kualitas-bibit/1",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"kualitas-bibit",
+										"1"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Supplier",
+					"item": [
+						{
+							"name": "Create Supplier",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"namaSupplier\": \"CV. Harum Jaya\",\n  \"nomorHp\": \"081299998888\",\n  \"email\": \"harum.jaya@outlook.com\",\n  \"status\": \"AKTIF\"\n}"
+								},
+								"url": {
+									"raw": "{{base_url}}/api/suppliers",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"suppliers"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get All Supplier",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{base_url}}/api/suppliers?search=Harum&page=0&size=10&sort=namaSupplier,asc",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"suppliers"
+									],
+									"query": [
+										{
+											"key": "search",
+											"value": "Harum"
+										},
+										{
+											"key": "page",
+											"value": "0"
+										},
+										{
+											"key": "size",
+											"value": "10"
+										},
+										{
+											"key": "sort",
+											"value": "namaSupplier,asc"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get Supplier By Id",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{base_url}}/api/suppliers/1",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"suppliers",
+										"1"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Update Supplier",
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"namaSupplier\": \"CV. Harum Sejahtera\",\n  \"nomorHp\": \"081299998888\",\n  \"email\": \"harum.sejahtera@outlook.com\",\n  \"status\": \"NON_AKTIF\"\n}"
+								},
+								"url": {
+									"raw": "{{base_url}}/api/suppliers/1",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"suppliers",
+										"1"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Delete Supplier",
+							"request": {
+								"method": "DELETE",
+								"header": [],
+								"url": {
+									"raw": "{{base_url}}/api/suppliers/1",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"suppliers",
+										"1"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Produk",
+					"item": [
+						{
+							"name": "Create Produk",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"kodeProduk\": \"PRD-006\",\n  \"namaProduk\": \"Chanel Fresh 100ml\",\n  \"hargaBeliDefault\": 110000.00,\n  \"hargaJualDefault\": 180000.00,\n  \"stok\": 40,\n  \"stokMinimum\": 5,\n  \"aromaId\": 3,\n  \"ukuranBotolId\": 5,\n  \"kualitasBibitId\": 2\n}"
+								},
+								"url": {
+									"raw": "{{base_url}}/api/produk",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"produk"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get All Produk",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{base_url}}/api/produk?search=Chanel&page=0&size=10&sort=namaProduk,asc",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"produk"
+									],
+									"query": [
+										{
+											"key": "search",
+											"value": "Chanel"
+										},
+										{
+											"key": "page",
+											"value": "0"
+										},
+										{
+											"key": "size",
+											"value": "10"
+										},
+										{
+											"key": "sort",
+											"value": "namaProduk,asc"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get Produk By Id",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{base_url}}/api/produk/1",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"produk",
+										"1"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Update Produk",
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"kodeProduk\": \"PRD-006-REV\",\n  \"namaProduk\": \"Chanel Fresh 100ml Extreme\",\n  \"hargaBeliDefault\": 115000.00,\n  \"hargaJualDefault\": 185000.00,\n  \"stok\": 42,\n  \"stokMinimum\": 6,\n  \"aromaId\": 3,\n  \"ukuranBotolId\": 5,\n  \"kualitasBibitId\": 3\n}"
+								},
+								"url": {
+									"raw": "{{base_url}}/api/produk/1",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"produk",
+										"1"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Delete Produk",
+							"request": {
+								"method": "DELETE",
+								"header": [],
+								"url": {
+									"raw": "{{base_url}}/api/produk/1",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"produk",
+										"1"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Transaksi",
+			"item": [
+				{
+					"name": "Barang Masuk",
+					"item": [
+						{
+							"name": "Simpan Barang Masuk",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"supplierId\": 1,\n  \"tanggal\": \"2026-06-15\",\n  \"details\": [\n    {\n      \"produkId\": 1,\n      \"qty\": 10,\n      \"hargaBeli\": 45000.00\n    },\n    {\n      \"produkId\": 2,\n      \"qty\": 15,\n      \"hargaBeli\": 65000.00\n    }\n  ]\n}"
+								},
+								"url": {
+									"raw": "{{base_url}}/api/barang-masuk",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"barang-masuk"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get Barang Masuk By Id",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{base_url}}/api/barang-masuk/1",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"barang-masuk",
+										"1"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Barang Keluar",
+					"item": [
+						{
+							"name": "Simpan Barang Keluar",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"tanggal\": \"2026-06-15\",\n  \"details\": [\n    {\n      \"produkId\": 1,\n      \"qty\": 5,\n      \"hargaJual\": 75000.00\n    }\n  ]\n}"
+								},
+								"url": {
+									"raw": "{{base_url}}/api/barang-keluar",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"barang-keluar"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Get Barang Keluar By Id",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{base_url}}/api/barang-keluar/1",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"barang-keluar",
+										"1"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Laporan",
+			"item": [
+				{
+					"name": "Laporan Barang Masuk",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/api/reports/barang-masuk?startDate=2026-06-01&endDate=2026-06-30",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"reports",
+								"barang-masuk"
+							],
+							"query": [
+								{
+									"key": "startDate",
+									"value": "2026-06-01"
+								},
+								{
+									"key": "endDate",
+									"value": "2026-06-30"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Laporan Barang Keluar",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/api/reports/barang-keluar?startDate=2026-06-01&endDate=2026-06-30",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"reports",
+								"barang-keluar"
+							],
+							"query": [
+								{
+									"key": "startDate",
+									"value": "2026-06-01"
+								},
+								{
+									"key": "endDate",
+									"value": "2026-06-30"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Laporan Stok (Semua)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/api/reports/stok",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"reports",
+								"stok"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Laporan Stok Menipis",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/api/reports/stok?lowStockOnly=true",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"reports",
+								"stok"
+							],
+							"query": [
+								{
+									"key": "lowStockOnly",
+									"value": "true"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Laporan Keuntungan",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/api/reports/keuntungan?startDate=2026-06-01&endDate=2026-06-30",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"reports",
+								"keuntungan"
+							],
+							"query": [
+								{
+									"key": "startDate",
+									"value": "2026-06-01"
+								},
+								{
+									"key": "endDate",
+									"value": "2026-06-30"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "http://localhost:8085",
+			"type": "string"
+		}
+	]
+}
